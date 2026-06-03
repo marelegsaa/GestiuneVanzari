@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+
+# Baza de date (se genereaza automat la prima rulare)
+*.mdf
+*.ldf
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docview
